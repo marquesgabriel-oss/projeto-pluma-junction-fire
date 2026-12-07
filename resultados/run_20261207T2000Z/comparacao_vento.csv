@@ -1,0 +1,7 @@
+camera,beta_visada,vento_para,U100_ms,U_direita_previsto_ms,U_afastando_ms,dx_mediano_px_min,vx_aparente_ms_aprox,n_intervalos,sinal_compativel
+bm-e-mobo-c,70.6,63.0,4.24,-0.56,4.2,-0.5,-0.04,31,True
+hp-e-mobo-c,147.2,63.0,4.24,-4.22,0.43,0.3,0.05,23,False
+hp-s-mobo-c,147.2,63.1,4.27,-4.25,0.44,7.5,1.46,3,False
+mg-e-mobo-c,87.9,62.8,4.18,-1.77,3.78,-1.0,-0.04,26,True
+vo-n-mobo-c,305.9,62.7,4.16,3.71,-1.88,82.3,6.98,2,True
+vo-w-mobo-c,305.9,62.9,4.21,3.75,-1.91,-3.7,-0.32,2,False

@@ -1,0 +1,5 @@
+versao,psnr,ssim,detectou,conf,iou_mascara_vs_original
+bicubica,38.098,0.916,0.583,0.232,0.417
+espcn,37.545,0.907,0.667,0.308,0.445
+fsrcnn,37.427,0.905,0.583,0.266,0.429
+original,,,0.75,0.325,1.0

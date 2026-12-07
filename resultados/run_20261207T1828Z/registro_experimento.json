@@ -1,0 +1,165 @@
+{
+  "cfg": {
+    "SEED": 42,
+    "BASE": "/content/pluma",
+    "RUN_ID": "run_20261207T1828Z",
+    "FIGLIB_URL": "https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/",
+    "EVENT": "20260629_JunctionFire",
+    "CAMERAS": [
+      "bm-e-mobo-c",
+      "hp-e-mobo-c",
+      "hp-s-mobo-c",
+      "mg-e-mobo-c",
+      "vo-n-mobo-c",
+      "vo-w-mobo-c"
+    ],
+    "TRAIN_REPO": "pyronear/pyro-sdis",
+    "N_TRAIN_POOL": 2500,
+    "VAL_FRAC": 0.15,
+    "MODO": "rapido",
+    "MODEL_BASE": "yolo26n.pt",
+    "IMGSZ_TRAIN": 640,
+    "BATCH": 32,
+    "PATIENCE": 5,
+    "WORKERS": 2,
+    "CACHE": "ram",
+    "RESIZE_MAX": 640,
+    "AUG": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "degrees": 0.0,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 1.0,
+      "mixup": 0.0,
+      "close_mosaic": 5
+    },
+    "IMGSZ_INF": 1280,
+    "CONF": 0.2,
+    "SAM_MODEL": "sam2.1_b.pt",
+    "CROP_FACTOR": 3.0,
+    "CROP_MIN": 512,
+    "SR_SCALE": 4,
+    "SR_CROP": 640,
+    "SR_N": 12,
+    "SR_MODELS": {
+      "espcn": "https://raw.githubusercontent.com/fannymonori/TF-ESPCN/master/export/ESPCN_x4.pb",
+      "fsrcnn": "https://raw.githubusercontent.com/Saafke/FSRCNN_Tensorflow/master/models/FSRCNN_x4.pb"
+    },
+    "HFOV_DEG": 90.0,
+    "EPOCHS": 20,
+    "FREEZE": 10,
+    "TIME_H": 0.3,
+    "DETECTOR_ANALISE": "treinado"
+  },
+  "env": {
+    "python": "3.13.16",
+    "ultralytics": "8.4.230",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "opencv": "5.1.0",
+    "has_dnn_superres": true
+  },
+  "train_dir": "/content/pluma/runs/run_20261207T1828Z",
+  "val_metrics": {
+    "mAP50": 0.3925604177755606,
+    "mAP50_95": 0.15937156534877633,
+    "precisao": 0.5469124995198877,
+    "recall": 0.39409545144701474
+  },
+  "teste_junction": [
+    {
+      "index": "bm-e-mobo-c",
+      "img_com_fumaca": 40.0,
+      "img_sem_fumaca": 41.0,
+      "recall_quadro": 0.625,
+      "taxa_FP": 0.5366,
+      "min_ate_1a_deteccao": 2.0
+    },
+    {
+      "index": "hp-e-mobo-c",
+      "img_com_fumaca": 37.0,
+      "img_sem_fumaca": 40.0,
+      "recall_quadro": 0.0811,
+      "taxa_FP": 0.25,
+      "min_ate_1a_deteccao": 1.95
+    },
+    {
+      "index": "hp-s-mobo-c",
+      "img_com_fumaca": 37.0,
+      "img_sem_fumaca": 40.0,
+      "recall_quadro": 0.0,
+      "taxa_FP": 0.0,
+      "min_ate_1a_deteccao": NaN
+    },
+    {
+      "index": "mg-e-mobo-c",
+      "img_com_fumaca": 40.0,
+      "img_sem_fumaca": 40.0,
+      "recall_quadro": 0.0,
+      "taxa_FP": 0.0,
+      "min_ate_1a_deteccao": NaN
+    },
+    {
+      "index": "vo-n-mobo-c",
+      "img_com_fumaca": 40.0,
+      "img_sem_fumaca": 41.0,
+      "recall_quadro": 0.0,
+      "taxa_FP": 0.0,
+      "min_ate_1a_deteccao": NaN
+    },
+    {
+      "index": "vo-w-mobo-c",
+      "img_com_fumaca": 40.0,
+      "img_sem_fumaca": 40.0,
+      "recall_quadro": 0.05,
+      "taxa_FP": 0.0,
+      "min_ate_1a_deteccao": 9.0333
+    },
+    {
+      "index": "TOTAL",
+      "img_com_fumaca": 234.0,
+      "img_sem_fumaca": 242.0,
+      "recall_quadro": 0.1282,
+      "taxa_FP": 0.1322,
+      "min_ate_1a_deteccao": 1.95
+    }
+  ],
+  "super_resolucao": [
+    {
+      "versao": "bicubica",
+      "psnr": 35.893,
+      "ssim": 0.873,
+      "detectou": 0.111,
+      "conf": 0.042,
+      "iou_mascara_vs_original": 0.451
+    },
+    {
+      "versao": "original",
+      "psnr": NaN,
+      "ssim": NaN,
+      "detectou": 0.222,
+      "conf": 0.086,
+      "iou_mascara_vs_original": 1.0
+    }
+  ],
+  "era5": {
+    "produto": "ERA5 via Open-Meteo archive API (models=era5)",
+    "celula": [
+      33.25,
+      -116.75
+    ],
+    "resolucao": "0.25 deg, 1 h",
+    "extracao": "célula mais próxima + interpolação linear no tempo (u, v)"
+  },
+  "fontes": {
+    "imagens": "HPWREN FIgLib (http://hpwren.ucsd.edu/)",
+    "treino": "pyronear/pyro-sdis (Apache-2.0)",
+    "incendio": "CAL FIRE incidents API",
+    "cameras": "https://www.hpwren.ucsd.edu/cameras/sites.js"
+  }
+}

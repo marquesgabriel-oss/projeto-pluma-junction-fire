@@ -1,0 +1,7 @@
+camera,site,lat,lon,elev_m,agl_m,az_nominal,bearing_to_fire,dist_km,m_per_px_approx,source
+bm-e-mobo-c,Big Black Mountain,33.15992,-116.80807,1236,4,90,70.6,10.3,5.27,https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20260629_JunctionFire_bm-e-mobo-c/
+hp-e-mobo-c,"High Point, Palomar Mountain",33.36302,-116.83622,1871,20,90,147.2,22.78,11.65,https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20260629_JunctionFire_hp-e-mobo-c/
+hp-s-mobo-c,"High Point, Palomar Mountain",33.36302,-116.83622,1871,20,180,147.2,22.78,11.65,https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20260629_JunctionFire_hp-s-mobo-c/
+mg-e-mobo-c,Mesa Grande,33.18891,-116.7606,1304,20,90,87.9,5.3,2.71,https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20260629_JunctionFire_mg-e-mobo-c/
+vo-n-mobo-c,Volcan Mountain,33.13826,-116.61702,1670,20,0,305.9,9.95,5.09,https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20260629_JunctionFire_vo-n-mobo-c/
+vo-w-mobo-c,Volcan Mountain,33.13826,-116.61702,1670,20,270,305.9,9.95,5.09,https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20260629_JunctionFire_vo-w-mobo-c/

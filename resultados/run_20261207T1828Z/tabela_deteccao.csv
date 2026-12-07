@@ -1,0 +1,8 @@
+,img_com_fumaca,img_sem_fumaca,recall_quadro,taxa_FP,min_ate_1a_deteccao
+bm-e-mobo-c,40.0,41.0,0.625,0.537,2.0
+hp-e-mobo-c,37.0,40.0,0.081,0.25,1.95
+hp-s-mobo-c,37.0,40.0,0.0,0.0,
+mg-e-mobo-c,40.0,40.0,0.0,0.0,
+vo-n-mobo-c,40.0,41.0,0.0,0.0,
+vo-w-mobo-c,40.0,40.0,0.05,0.0,9.033
+TOTAL,234.0,242.0,0.128,0.132,1.95
